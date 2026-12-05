@@ -1,8 +1,12 @@
 # Drievoet: eigen e-mailaanmelding activeren
 
-De persoonlijke ruimte is voorbereid in `docs/assets/personal.js`. De openbare ontdekroute werkt zonder registratie. Er is nog geen nieuw Supabase-project gekoppeld: `docs/assets/personal-config.js` staat bewust op `enabled:false`. Er worden dan geen aanmeldverzoeken verzonden of e-mailadressen verzameld. De Waaier blijft geheel apart.
+De persoonlijke ruimte staat in `docs/assets/personal.js`. De openbare ontdekroute werkt zonder registratie. Het aparte project `vmyrtakjyrhubfhcixbw` is gekoppeld via de publieke project-URL en publishable key. De instellingen-API antwoordt met HTTP 200: e-mail en registratie aan, e-mailbevestiging vereist. Er is nog geen echte aanmeldmail verstuurd of code bevestigd. De Waaier blijft geheel apart.
 
-## Eén stap tegelijk
+## Volgende stap: e-mailverzending en code controleren
+
+Open https://supabase.com/dashboard/project/vmyrtakjyrhubfhcixbw/auth/smtp. Stel zo nodig eigen SMTP in voor openbare registratie. Controleer daarna beide code-sjablonen hieronder.
+
+## Inrichting, stap voor stap
 
 1. Open https://supabase.com/dashboard/projects en kies **New project**. Naam: **Drievoet**. Kies gewone PostgreSQL en een Europese regio. Bewaar het databasewachtwoord zelf.
 2. Stuur voor de app alleen de project-URL en de **publishable key** (`sb_publishable_…`). Geen databasewachtwoord, secret key of service_role-sleutel.

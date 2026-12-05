@@ -1,7 +1,7 @@
 /* Personal discovery spaces. Supabase verifies identity; discoveries remain local/JSON. */
 (() => {
  'use strict';
- const VERSION='drievoet-u-r1',root=new URL('../',document.currentScript.src),params=new URLSearchParams(location.search),uuid=x=>typeof x==='string'&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(x),raw=params.get('ruimte');
+ const VERSION='drievoet-u-r2',root=new URL('../',document.currentScript.src),params=new URLSearchParams(location.search),uuid=x=>typeof x==='string'&&/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(x),raw=params.get('ruimte');
  let spaceId=uuid(raw)?raw.toLowerCase():null,portal=raw==='mijn',invalid=raw!==null&&!spaceId&&!portal,user=null,session=null,busy=false,email='',cooldown=0;
  const legacyKey='ark-bezoekersontdekkingen-v1',prefix='drievoet:u:',cfg=window.ARK_PERSONAL_CONFIG||{},personal=()=>Boolean(user&&spaceId&&user.id===spaceId),key=()=>prefix+spaceId+':ontdekkingen-v1';
  let validConfig=false,authKey=null;

@@ -4,11 +4,11 @@ Openbare ontdekroute: https://kruin.github.io/drievoet/route/.
 
 Persoonlijke ingang: https://kruin.github.io/drievoet/u/.
 
-## Persoonlijke ruimte · drievoet-u-r1
+## Persoonlijke ruimte · drievoet-u-r2
 
-Voorbereid: een persoonlijke ingang per U, eigen browserverzameling, aanklikbare QR en JSON met controle op bestandsversie en lokale reservekopie vóór samenvoegen. Ontdekkingen worden nog niet online gesynchroniseerd.
+Beschikbaar: een persoonlijke ingang per U, eigen browserverzameling, aanklikbare QR en JSON met controle op bestandsversie en lokale reservekopie vóór samenvoegen. Ontdekkingen worden nog niet online gesynchroniseerd.
 
-De e-mailaanmelding staat bewust uit: Kruin heeft voor Drievoet een apart Supabase-project gekozen, dat nog aangemaakt moet worden. Volg [SUPABASE-DRIEVOET.md](SUPABASE-DRIEVOET.md). Gebruik geen instellingen, sessies of database van De Waaier. Alleen publieke projectgegevens komen in de app; geheimen horen uitsluitend in het dashboard.
+Drievoet is gekoppeld aan het eigen Supabase-project. De publieke verbinding is gecontroleerd via `/auth/v1/settings`: e-mailaanmelding en registratie staan aan. De echte e-mailverzending en het code-sjabloon moeten nog worden gecontroleerd. Volg [SUPABASE-DRIEVOET.md](SUPABASE-DRIEVOET.md). Gebruik geen instellingen, sessies of database van De Waaier. Alleen publieke projectgegevens komen in de app; geheimen horen uitsluitend in het dashboard.
 
 De openbare ontdekroute en de oude anonieme browserverzameling blijven beschikbaar. De nieuwe ingang leest of vervangt die verzameling niet automatisch.
 

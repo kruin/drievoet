@@ -1,9 +1,15 @@
 {
   "name": "Drievoet · Kruins Ark",
-  "version": "drievoet-u-r1",
+  "version": "drievoet-u-r2",
   "date": "2026-12-05",
-  "sourceCommit": "febb6a1a0a39d03e2dfa7fb4f7907e2a87fd81f4",
-  "personalSpaceStatus": "awaiting-separate-supabase-project",
+  "sourceCommit": "beb0cf2a4ebabe48e694f6e92423c99fb587d2b7",
+  "personalSpaceStatus": "project-connected-email-test-pending",
   "discoveryStorage": "local-browser-and-json",
-  "fileFormatVersion": 1
+  "fileFormatVersion": 1,
+  "emailDelivery": "not-tested",
+  "authSettingsVerified": {
+    "emailEnabled": true,
+    "signupEnabled": true,
+    "emailConfirmationRequired": true
+  }
 }
