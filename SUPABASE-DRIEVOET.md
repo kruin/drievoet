@@ -1,10 +1,14 @@
 # Drievoet: eigen e-mailaanmelding activeren
 
-De persoonlijke ruimte staat in `docs/assets/personal.js`. De openbare ontdekroute werkt zonder registratie. Het aparte project `vmyrtakjyrhubfhcixbw` is gekoppeld via de publieke project-URL en publishable key. De instellingen-API antwoordt met HTTP 200: e-mail en registratie aan, e-mailbevestiging vereist. Er is nog geen echte aanmeldmail verstuurd of code bevestigd. De Waaier blijft geheel apart.
+De persoonlijke ruimte staat in `docs/assets/personal.js`. De openbare ontdekroute werkt zonder registratie. Het aparte project `qutzqiwtheoiouguxuxy` is gekoppeld via de publieke project-URL en publishable key. De instellingen-API antwoordt met HTTP 200: e-mail en registratie aan, e-mailbevestiging vereist. Er is nog geen echte aanmeldmail verstuurd of code bevestigd. De Waaier blijft geheel apart.
+
+## Projectvervanging · 5 december 2026
+
+Het vorige project is door Kruin verwijderd. De app gebruikt nu uitsluitend het nieuwe project. De aanmeldopslag is per project gescheiden; oude tokens worden niet gebruikt. Persoonlijke browserverzamelingen blijven ongewijzigd bewaard. Gebruik de algemene `/u/`-ingang om je nieuwe gebruikersnummer te krijgen. Oude projectgebruikers en SMTP-/sjablooninstellingen worden niet automatisch overgenomen.
 
 ## Volgende stap: e-mailverzending en code controleren
 
-Open https://supabase.com/dashboard/project/vmyrtakjyrhubfhcixbw/auth/smtp. Stel zo nodig eigen SMTP in voor openbare registratie. Controleer daarna beide code-sjablonen hieronder.
+Open https://supabase.com/dashboard/project/qutzqiwtheoiouguxuxy/auth/smtp. Stel zo nodig eigen SMTP in voor openbare registratie. Controleer daarna beide code-sjablonen hieronder.
 
 ## Inrichting, stap voor stap
 

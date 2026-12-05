@@ -2,3 +2,4 @@ Kruins Ark · productie · eerste tranche · teasers, ontdekking en pendelvaart 
 
 Drievoet · drievoet-u-r1 · persoonlijke ingang voorbereid · 2026-12-05 · apart Supabase-project nog te koppelen
 Drievoet · drievoet-u-r2 · eigen Supabase-project gekoppeld; publieke instellingen gecontroleerd; echte aanmeldmail nog te testen · 2026-12-05
+Drievoet · drievoet-u-r3 · opnieuw aangemaakt Supabase-project gekoppeld; publieke instellingen gecontroleerd; oude browsergegevens behouden · 2026-12-05
